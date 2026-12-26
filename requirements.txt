@@ -3,3 +3,4 @@ uvicorn==0.34.0
 python-multipart==0.0.20
 twilio==9.4.3
 whoosh==2.7.4
+requests==2.32.3
